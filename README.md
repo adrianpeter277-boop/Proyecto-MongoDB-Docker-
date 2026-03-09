@@ -1,0 +1,1 @@
+Proyecto en desarrollo con Node.js, Docker y MongoDB. Contiene una API que se ejecuta en contenedores Docker y utiliza MongoDB como base de datos, facilitando despliegue y pruebas en entornos aislados.
