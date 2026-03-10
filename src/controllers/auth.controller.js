@@ -22,7 +22,10 @@ export const register = async(req, res) => {
         expiresIn: "1d"
     },(err, token)=>{
         if(err) console.log(err);
-        res.json({token});
+        res.cookie('token',token)
+        res.json(
+            {message :"Usuario creado correctamente"}
+        )
     })
 
     //res.json(userSaved)
